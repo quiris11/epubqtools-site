@@ -13,3 +13,4 @@ https://github.com/quiris11/epubQTools
   `apple-touch-icon.png`. Po zmianie menu albo ustawień wtyczki – zrobić je od nowa.
 - Przy nowej wersji: numer w przykładach wiersza poleceń (`epubQTools-1.4`) i nowy link
   w „Na blogu” / „On the blog” (oba `index.html`).
+- `googlec3d5c12a4cec75ca.html` – potwierdzenie własności epubqtools.blaut.biz w Google Search Console. Nie usuwać.
