@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>epubQTools – EPUB e-books that read well, especially on Kindle</title>
+<meta name="description" content="epubQTools is a free calibre plugin and command-line tool: it hyphenates words, fixes errors in EPUB books, opens notes in a pop-up on Kindle and adds page numbers.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="https://epubqtools.blaut.biz/">
+<link rel="alternate" hreflang="pl" href="https://epubqtools.blaut.biz/pl/">
+<meta property="og:title" content="epubQTools">
+<meta property="og:description" content="A calibre plugin that fixes EPUB books: hyphenates words, fixes errors, opens notes in a pop-up on Kindle.">
+<meta property="og:image" content="https://epubqtools.blaut.biz/img/en-menu.png">
+<meta property="og:url" content="https://epubqtools.blaut.biz/">
+</head>
+<body>
+
+<div class="top-band">
+<div class="wrap">
+
+<header class="bar">
+  <a class="brand" href="./"><img src="img/logo.svg" alt="">epubQTools</a>
+  <nav class="links">
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://github.com/quiris11/epubQTools">GitHub</a>
+    <a href="pl/" hreflang="pl" lang="pl">Polski</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <span class="eyebrow">calibre plugin · command line</span>
+    <h1>E-books that read well. On Kindle too.</h1>
+    <p class="lead">epubQTools fixes EPUB books: it <strong>hyphenates words</strong>, fixes publishers’ errors, opens notes in a pop-up on Kindle and adds page numbers. In calibre you just select books and click one button.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/quiris11/epubQTools/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download the calibre plugin</a>
+      <a class="btn ghost" href="https://github.com/quiris11/epubQTools#readme">Manual</a>
+    </div>
+    <p class="cta-note">Free, open source · calibre 6.17 or newer · Windows, macOS, Linux</p>
+  </div>
+
+  <div class="demo">
+    <input type="radio" name="view" id="v-before">
+    <input type="radio" name="view" id="v-after" checked>
+    <div class="switch" role="group" aria-label="Comparison">
+      <label for="v-before">Before</label>
+      <label for="v-after">After epubQTools</label>
+    </div>
+    <div class="device">
+      <div class="screen" lang="en">
+        <div class="meta"><span>Lewis Carroll · Alice in Wonderland</span><span>09:12</span></div>
+<div class="page before">
+<p>Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”</p>
+<p>So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.</p>
+</div>
+<div class="page after">
+<p>Al&shy;ice was be&shy;gin&shy;ning to get very tired of sit&shy;ting by her sis&shy;ter on the bank, and of hav&shy;ing noth&shy;ing to do: once or twice she had peeped into the book her sis&shy;ter was read&shy;ing, but it had no pic&shy;tures or con&shy;ver&shy;sa&shy;tions in it, “and what is the use of a book,” thought Al&shy;ice “with&shy;out pic&shy;tures or con&shy;ver&shy;sa&shy;tions?”</p>
+<p>So she was con&shy;sid&shy;er&shy;ing in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the plea&shy;sure of mak&shy;ing a daisy-chain would be worth the trou&shy;ble of get&shy;ting up and pick&shy;ing the daisies, when sud&shy;denly a White Rab&shy;bit with pink eyes ran close by her.</p>
+</div>
+        <div class="meta bottom"><span>Page 1</span><span>1%</span></div>
+      </div>
+    </div>
+    <p class="demo-note">The real opening of “Alice” before and after the fix. Switch and compare the gaps between words.</p>
+  </div>
+</div>
+
+</div>
+</div>
+
+<section class="band" id="features">
+<div class="wrap">
+  <p class="kicker">What it fixes</p>
+  <h2>Fewer gaps, fewer errors, more comfort</h2>
+  <p class="intro">The original book is not changed. The fixed book is a new file, in calibre a new version of the book. The original is kept, and you can go back to it with one click.</p>
+  <div class="cards">
+    <div class="card">
+      <span class="glyph">hy-phen</span>
+      <h3>Hyphenation</h3>
+      <p>Words are hyphenated by the rules of the book’s language, so justified text has no gaps between words. The Polish dictionary is built in; other languages use calibre’s dictionaries. It works on newer Kindles too.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">w&nbsp;i&nbsp;z</span>
+      <h3>No “w”, “i”, “z” at line ends</h3>
+      <p>In Polish books single letters go to the next line together with the following word. In letter-spaced text the words do not run together.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">¹²³</span>
+      <h3>Notes in a pop-up</h3>
+      <p>On Kindle a note opens in a small window over the text, instead of taking you to the end of the book.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">p. 42</span>
+      <h3>Page numbers</h3>
+      <p>Books without page numbers get approximate ones, so the reader shows pages like a printed edition.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">✓</span>
+      <h3>Fixes publishers’ errors</h3>
+      <p>Broken styles, covers, links and tables of contents, empty titles, spaces in file names inside the book: everything that spoils reading or makes a reader refuse the file.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">□□</span>
+      <h3>Removes shop clutter</h3>
+      <p>Hidden texts, fundraising and support pages, runs of invisible characters which older Kindles show as boxes.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">Aa</span>
+      <h3>Embedded fonts</h3>
+      <p>Decrypts obfuscated fonts so the reader can use them. If you like, it removes fonts and colours or changes the text alignment.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">↗</span>
+      <h3>Send to Kindle from calibre</h3>
+      <p>A window with Amazon’s Send to Kindle page, where the fixed books are added by themselves. You just click “Send”.</p>
+    </div>
+    <div class="card">
+      <span class="glyph">KFX</span>
+      <h3>KFX over a cable</h3>
+      <p>With the KFX Output plugin and Kindle Previewer it also makes KFX files, with hyphenation, to copy to a Kindle over USB. On Linux too.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band alt" id="how">
+<div class="wrap">
+  <p class="kicker">How it works</p>
+  <h2>Three clicks in calibre</h2>
+  <ol class="steps">
+    <li><h3>Select books</h3><p>One or a whole shelf. Books with DRM are left unchanged.</p></li>
+    <li><h3>Click epubQTools</h3><p>Fixing runs in the background, and you can keep using calibre meanwhile.</p></li>
+    <li><h3>Read</h3><p>Send the books with Send to Kindle, by email from calibre, or copy them to your reader.</p></li>
+  </ol>
+  <figure class="shot">
+    <img src="img/en-menu.png" width="1600" height="546" alt="calibre window with the epubQTools button and its menu: Fix the selected books, Undo the epubQTools fix, Restore the original, Pass to Send to Kindle, Settings">
+    <figcaption>The epubQTools button on the calibre toolbar. The arrow next to it opens a menu: you can also undo the fix or restore the original.</figcaption>
+  </figure>
+  <div class="shots">
+    <figure class="shot">
+      <a href="img/en-settings.png"><img src="img/en-settings.png" width="1690" height="866" alt="Plugin settings: hyphenation, text appearance, page list, KFX, Send to Kindle, new versions" loading="lazy"></a>
+      <figcaption>Settings: what to change in the books. The defaults suit most people.</figcaption>
+    </figure>
+    <figure class="shot">
+      <a href="img/en-send-to-kindle.png"><img src="img/en-send-to-kindle.png" width="1600" height="727" alt="Send to Kindle window with a bar: secure connection to amazon.com, number of books ready to send" loading="lazy"></a>
+      <figcaption>Passing to Send to Kindle: the page address and the books ready to send are shown at the top.</figcaption>
+    </figure>
+  </div>
+</div>
+</section>
+
+<section class="band" id="install">
+<div class="wrap">
+  <p class="kicker">Install</p>
+  <h2>Choose how you want to use it</h2>
+  <p class="intro">The plugin and the command line fix books the same way. The terminal can also check books, rename files and prepare them for Send to Kindle.</p>
+  <div class="install">
+    <div class="card">
+      <span class="tag">The easiest</span>
+      <h3>calibre plugin</h3>
+      <ol>
+        <li>Download <strong>epubQTools-calibre-VERSION.zip</strong> from the latest release (under “Assets”). Do not unpack it.</li>
+        <li>In calibre choose <strong>Preferences → Plugins → Load plugin from file</strong> and pick the downloaded file.</li>
+        <li>When calibre asks where to show the button, select <strong>The main toolbar</strong>.</li>
+        <li>Restart calibre.</li>
+      </ol>
+      <p>Once a day the plugin checks whether a new version is out (you can turn this off). It speaks calibre’s language: English or Polish.</p>
+      <a class="btn primary" href="https://github.com/quiris11/epubQTools/releases/latest">Download the plugin</a>
+    </div>
+    <div class="card">
+      <span class="tag">For advanced users</span>
+      <h3>Command line</h3>
+      <ol>
+        <li>Install Python 3.</li>
+        <li>Download “Source code (zip)” from the latest release and unpack it.</li>
+        <li>Install the libraries and give the folder with your books:</li>
+      </ol>
+<pre>python3 -m pip install lxml css-parser tinycss2
+
+python3 epubQTools-1.4 -e ~/Books  <span class="c"># fix</span>
+python3 epubQTools-1.4 -q ~/Books  <span class="c"># check</span></pre>
+      <p>All options are described in the <a href="https://github.com/quiris11/epubQTools#command-line">manual</a>.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="band alt" id="safety">
+<div class="wrap">
+  <p class="kicker">Send to Kindle</p>
+  <h2>Is sending through the plugin safe?</h2>
+  <ul class="checks">
+    <li><strong>Your password goes only to Amazon.</strong> The window shows the ordinary Amazon page. The plugin does not read anything you type there and sends nothing by itself: you send, with the button on the page.</li>
+    <li><strong>You can see where you are.</strong> The page address is always shown at the top of the window. If the connection is not a secure connection to Amazon, the address turns red.</li>
+    <li><strong>Only Amazon pages.</strong> Links leading elsewhere open in your web browser. Only an Amazon page gets the books.</li>
+    <li><strong>You don’t have to sign in.</strong> “Send via my browser…” opens the Send to Kindle page in your browser, with a folder of books next to it to drag in.</li>
+  </ul>
+</div>
+</section>
+
+<section class="band" id="faq">
+<div class="wrap">
+  <p class="kicker">FAQ</p>
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details>
+      <summary>Does epubQTools change my original book?</summary>
+      <div><p>No. In calibre the fixed book becomes the EPUB format, and the original is kept in the book’s data files (“epubQTools original.epub”). The button’s menu can undo the fix or restore the original. In the terminal the fixed copy goes to a separate <code>MOH</code> folder.</p></div>
+    </details>
+    <details>
+      <summary>Kindle shows my Polish book as English. Is that a bug?</summary>
+      <div><p>No. Since mid-July 2026 Amazon’s servers change Polish to English when a book goes through Send to Kindle. Kindle has no Polish dictionary, but with “English” it turns hyphenation on. Where to break the words is set by epubQTools, so they are hyphenated the Polish way.</p>
+      <p><a href="https://github.com/quiris11/epubQTools#kindle-an-english-book-with-words-hyphenated-the-polish-way">The full explanation in the manual</a>.</p></div>
+    </details>
+    <details>
+      <summary>Which languages does it hyphenate?</summary>
+      <div><p>The language of the book. The Polish dictionary is part of epubQTools. Other languages use calibre’s dictionaries: the plugin always has them, the terminal when calibre is installed. calibre has no French dictionary, so French books are not hyphenated. Hyphenation can be turned off in the settings.</p></div>
+    </details>
+    <details>
+      <summary>Does it fix books with DRM?</summary>
+      <div><p>No. Books protected with DRM cannot be fixed; they stay unchanged, and the result window says so.</p></div>
+    </details>
+    <details>
+      <summary>Does the plugin send anything to the internet?</summary>
+      <div><p>Only once a day it asks GitHub whether a new version is out. GitHub sees your internet address, as with any visit to its pages, but nothing about your books. You can turn this off in the settings. You send the books yourself, on the Send to Kindle page.</p></div>
+    </details>
+    <details>
+      <summary>What about readers other than Kindle?</summary>
+      <div><p>The fixed book is an ordinary, valid EPUB, so it reads better on other readers and apps too. Some fixes (notes in a pop-up, page numbers, KFX) are made mainly with Kindle in mind.</p></div>
+    </details>
+    <details>
+      <summary>Something does not work, or a book cannot be fixed. Where do I report it?</summary>
+      <div><p>On GitHub: <a href="https://github.com/quiris11/epubQTools/issues">report a problem</a>. A description of what happens and the messages from the result window (the “Show details” button) help.</p></div>
+    </details>
+  </div>
+</div>
+</section>
+
+<section class="band alt" id="blog">
+<div class="wrap">
+  <p class="kicker">On the blog</p>
+  <h2>What’s new in each version</h2>
+  <p class="intro">Every version has a blog post about what changed and why (in Polish).</p>
+  <div class="versions">
+    <a href="https://blog.blaut.biz/2026/12/epubqtools-1-4-wiecej-o-dzieleniu-wyrazow-cofanie-poprawki-i-kfx-na-linuksie.html" hreflang="pl">1.4</a>
+    <a href="https://blog.blaut.biz/2026/12/epubqtools-1-3-kfx-z-dzielenie-wyrazow-zamiast-okrojonego-azw3-na-najnowszych-kindle.html" hreflang="pl">1.3</a>
+    <a href="https://blog.blaut.biz/2026/12/epubqtools-1-2-1-poprawka-dzielenia-wyrazow-na-nowszych-kindle.html" hreflang="pl">1.2.1</a>
+    <a href="https://blog.blaut.biz/2026/11/epubqtools-1-2-send-to-kindle-we-wtyczce-strony-jak-w-ksiazce-papierowej.html" hreflang="pl">1.2</a>
+    <a href="https://blog.blaut.biz/2026/11/epubqtools-1-1-polskie-e-booki-bez-dziur-miedzy-slowami-takze-na-nowszych-kindle.html" hreflang="pl">1.1</a>
+    <a href="https://blog.blaut.biz/2026/11/epubqtools-1-0-poprawianie-e-bookow-teraz-takze-jednym-kliknieciem-w-calibre.html" hreflang="pl">1.0</a>
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+  <div class="row">
+    <div>
+      <p>epubQTools is a free hobby project of a private person, not a company – provided “as is”, without warranty. It is free software under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL 3.0</a>.</p>
+      <p>Not affiliated with Amazon or the calibre project. Kindle is a trademark of Amazon.com, Inc.</p>
+      <p>© 2014–2026 Robert Błaut</p>
+    </div>
+    <div class="links">
+      <a href="https://github.com/quiris11/epubQTools">GitHub</a>
+      <a href="https://github.com/quiris11/epubQTools/issues">Report a problem</a>
+      <a href="https://blog.blaut.biz" hreflang="pl">Blog (Polish)</a>
+      <a href="pl/" hreflang="pl" lang="pl">Polski</a>
+    </div>
+  </div>
+</div>
+</footer>
+
+</body>
+</html>
