@@ -11,6 +11,12 @@
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" hreflang="en" href="https://epubqtools.blaut.biz/">
 <link rel="alternate" hreflang="pl" href="https://epubqtools.blaut.biz/pl/">
+<script>
+// Przeglądarka po polsku → polska strona. Nie, gdy ktoś sam wybrał angielską (link „English”
+// prowadzi do ./#en) albo przechodzi między podstronami. Nic nie jest zapisywane.
+if (/^pl\b/i.test(navigator.language || '') && !location.hash && document.referrer.indexOf(location.origin + '/') !== 0)
+  location.replace('pl/');
+</script>
 <meta property="og:title" content="epubQTools">
 <meta property="og:description" content="A calibre plugin that fixes EPUB books: hyphenates words, fixes errors, opens notes in a pop-up on Kindle.">
 <meta property="og:image" content="https://epubqtools.blaut.biz/img/en-menu.png">
